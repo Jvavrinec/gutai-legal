@@ -3,65 +3,279 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GutAI – Privacy Policy</title>
+  <title>Privacy Policy – GutAI</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-light: #eef2ff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #050810;
+        --surface: #0c1323;
+        --border: rgba(255,255,255,0.08);
+        --text-primary: #f1f5f9;
+        --text-secondary: #94a3b8;
+        --text-muted: #64748b;
+        --accent: #818cf8;
+        --accent-light: rgba(99,102,241,0.12);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #050810;
+      --surface: #0c1323;
+      --border: rgba(255,255,255,0.08);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #818cf8;
+      --accent-light: rgba(99,102,241,0.12);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-light: #eef2ff;
+    }
+
     body {
-      background: #050810;
-      color: #cbd5e1;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
       line-height: 1.7;
-      padding: 40px 24px 80px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
       max-width: 720px;
       margin: 0 auto;
+      padding: 60px 24px 80px;
     }
-    h1 { color: #fff; font-size: 2rem; font-weight: 900; margin-bottom: 6px; letter-spacing: -0.5px; }
-    .updated { color: #6b7a99; font-size: 0.875rem; margin-bottom: 32px; }
-    .card {
-      background: rgba(12,19,35,0.9);
-      border: 1px solid rgba(255,255,255,0.06);
+
+    .header {
+      margin-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 900;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 20px 22px;
-      margin-bottom: 14px;
+      padding: 22px 24px;
+      margin-bottom: 12px;
     }
-    h2 { color: #fff; font-size: 1rem; font-weight: 800; margin-bottom: 8px; }
-    p { color: #94a3b8; font-size: 0.9375rem; }
-    a { color: #a78bfa; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    .section h2 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .section p, .section ul {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+
+    .section ul li {
+      margin-bottom: 4px;
+    }
+
+    .section a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .section a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: June 2026</p>
+  <div class="container">
+    <div class="header">
+      <div class="badge">GutAI</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Last updated: July 2026</p>
+    </div>
 
-  <div class="card">
-    <h2>Information We Collect</h2>
-    <p>GutAI may collect account information, nutrition logs, meal analysis history, profile preferences and chat messages in order to provide personalized nutrition and gut health insights.</p>
-  </div>
+    <div class="section">
+      <h2>1. Who We Are</h2>
+      <p>GutAI is operated by Jakub Vavrinec, based in the Czech Republic (European Union). We are the data controller responsible for the personal data you provide through this app.</p>
+      <p style="margin-top:8px">Contact: <a href="mailto:gutai.app@gmail.com">gutai.app@gmail.com</a></p>
+    </div>
 
-  <div class="card">
-    <h2>How We Use Data</h2>
-    <p>We use your data to provide food analysis, nutrition recommendations, gut health insights, account functionality and app improvements.</p>
-  </div>
+    <div class="section">
+      <h2>2. What Data We Collect</h2>
+      <p>We collect the following categories of data:</p>
+      <ul style="margin-top:10px">
+        <li><strong>Account data:</strong> email address, authentication tokens</li>
+        <li><strong>Profile data:</strong> age, gender, weight, height, activity level, dietary preferences, health goals</li>
+        <li><strong>Health data</strong> (special category under GDPR Art. 9): meal logs, gut scores, daily symptoms, bowel habits, water intake, mood records</li>
+        <li><strong>Usage data:</strong> meal analysis history, AI chat messages, subscription status</li>
+        <li><strong>Technical data:</strong> device type, OS version, crash reports (no IP addresses stored)</li>
+      </ul>
+    </div>
 
-  <div class="card">
-    <h2>Third Party Services</h2>
-    <p>GutAI uses Supabase for authentication and data storage. AI responses are generated using OpenAI through secure backend services. Subscriptions are managed via RevenueCat.</p>
-  </div>
+    <div class="section">
+      <h2>3. Legal Basis for Processing (GDPR)</h2>
+      <p>We process your data on the following legal bases:</p>
+      <ul style="margin-top:10px">
+        <li><strong>Explicit consent (GDPR Art. 9(2)(a)):</strong> You explicitly consent to the processing of health data when you accept this policy and use health-tracking features.</li>
+        <li><strong>Contract performance (GDPR Art. 6(1)(b)):</strong> To provide the service you signed up for.</li>
+        <li><strong>Legitimate interests (GDPR Art. 6(1)(f)):</strong> To improve app performance and prevent fraud.</li>
+      </ul>
+      <p style="margin-top:10px">You may withdraw consent at any time by deleting your account.</p>
+    </div>
 
-  <div class="card">
-    <h2>Data Security</h2>
-    <p>We take reasonable measures to protect user information. Authentication tokens are stored in encrypted device storage. No method of transmission or storage is completely secure.</p>
-  </div>
+    <div class="section">
+      <h2>4. How We Use Your Data</h2>
+      <ul>
+        <li>To provide personalised nutrition and gut health analysis</li>
+        <li>To generate AI-powered meal scores and dietary suggestions</li>
+        <li>To track your gut health progress over time</li>
+        <li>To process premium subscription payments</li>
+        <li>To send optional daily check-in reminders (push notifications)</li>
+        <li>To improve app performance and fix bugs</li>
+      </ul>
+      <p style="margin-top:10px">We do not use your data for advertising or sell it to third parties.</p>
+    </div>
 
-  <div class="card">
-    <h2>Data Deletion</h2>
-    <p>You may delete your account and all associated data at any time directly in the app via Profile → Delete Account. This permanently removes all meals, chat history and personal information.</p>
-  </div>
+    <div class="section">
+      <h2>5. Third-Party Services</h2>
+      <p>GutAI shares data with the following trusted third-party processors:</p>
+      <ul style="margin-top:10px">
+        <li><strong>Supabase (EU servers):</strong> Authentication and secure data storage. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
+        <li><strong>Anthropic (AI backend):</strong> AI meal analysis. Messages are processed securely and not stored by Anthropic beyond the API call. <a href="https://anthropic.com/privacy" target="_blank" rel="noopener">anthropic.com/privacy</a></li>
+        <li><strong>RevenueCat:</strong> Subscription management. No payment card data is stored by us. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
+        <li><strong>Apple / Google:</strong> App Store and payment processing under their respective privacy policies.</li>
+      </ul>
+      <p style="margin-top:10px">All third parties are contractually bound to protect your data.</p>
+    </div>
 
-  <div class="card">
-    <h2>Contact</h2>
-    <p><a href="mailto:gutai.app@gmail.com">gutai.app@gmail.com</a></p>
+    <div class="section">
+      <h2>6. International Data Transfers</h2>
+      <p>Some of our third-party processors (Anthropic, RevenueCat) are based in the United States. Data transferred outside the EU/EEA is protected by Standard Contractual Clauses (SCCs) approved by the European Commission, ensuring an adequate level of protection under GDPR Chapter V.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Data Retention</h2>
+      <p>We retain your personal data for as long as your account is active. If you delete your account, all personal data — including meal history, check-ins, chat messages and profile information — is permanently deleted within 30 days. Anonymised, aggregated analytics data that cannot identify you may be retained indefinitely.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Your Rights Under GDPR</h2>
+      <p>As a user in the EU/EEA, you have the following rights:</p>
+      <ul style="margin-top:10px">
+        <li><strong>Right of access (Art. 15):</strong> Request a copy of your data</li>
+        <li><strong>Right to rectification (Art. 16):</strong> Correct inaccurate data</li>
+        <li><strong>Right to erasure (Art. 17):</strong> Delete your account and all data via Profile → Delete Account</li>
+        <li><strong>Right to restriction (Art. 18):</strong> Restrict how we process your data</li>
+        <li><strong>Right to data portability (Art. 20):</strong> Export your data (use CSV export in History)</li>
+        <li><strong>Right to object (Art. 21):</strong> Object to processing based on legitimate interests</li>
+        <li><strong>Right to withdraw consent:</strong> Withdraw at any time without affecting prior processing</li>
+      </ul>
+      <p style="margin-top:10px">To exercise any right, contact us at <a href="mailto:gutai.app@gmail.com">gutai.app@gmail.com</a>. We will respond within 30 days.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Children's Privacy</h2>
+      <p>GutAI is not directed at children under 13. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided us with personal data, please contact us and we will delete it promptly. Users aged 13–15 require parental consent to use the app.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Push Notifications</h2>
+      <p>GutAI may send optional daily reminders for check-ins. You can enable or disable push notifications at any time in your device settings or within the app under Profile → Notifications. No marketing messages are sent without your explicit consent.</p>
+    </div>
+
+    <div class="section">
+      <h2>11. Data Security</h2>
+      <p>We implement industry-standard security measures including TLS encryption in transit, encrypted storage via Supabase, and secure token-based authentication. However, no method of transmission over the internet or electronic storage is 100% secure. We cannot guarantee absolute security but commit to notifying affected users promptly in the event of a data breach.</p>
+    </div>
+
+    <div class="section">
+      <h2>12. Cookies and Tracking</h2>
+      <p>GutAI is a mobile application and does not use browser cookies. We do not use advertising tracking technologies or sell data to advertisers. Minimal, anonymised analytics may be collected to understand app performance.</p>
+    </div>
+
+    <div class="section">
+      <h2>13. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy periodically. We will notify you of material changes through an in-app notice or email at least 14 days before the change takes effect. Continued use of GutAI after the effective date constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <div class="section">
+      <h2>14. Supervisory Authority</h2>
+      <p>If you believe we have not handled your data lawfully, you have the right to lodge a complaint with your local data protection authority. In the Czech Republic, this is:</p>
+      <p style="margin-top:10px"><strong>Úřad pro ochranu osobních údajů (UOOU)</strong><br><a href="https://www.uoou.cz" target="_blank" rel="noopener">www.uoou.cz</a></p>
+    </div>
+
+    <div class="section">
+      <h2>15. Contact</h2>
+      <p>For any privacy-related questions or to exercise your rights:</p>
+      <p style="margin-top:8px"><a href="mailto:gutai.app@gmail.com">gutai.app@gmail.com</a></p>
+      <p style="margin-top:6px">We aim to respond to all requests within 30 days.</p>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 GutAI by Jakub Vavrinec. All rights reserved.</p>
+    </div>
   </div>
 </body>
 </html>

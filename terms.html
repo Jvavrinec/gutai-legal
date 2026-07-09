@@ -3,70 +3,241 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GutAI – Terms of Service</title>
+  <title>Terms of Service – GutAI</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-light: #eef2ff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #050810;
+        --surface: #0c1323;
+        --border: rgba(255,255,255,0.08);
+        --text-primary: #f1f5f9;
+        --text-secondary: #94a3b8;
+        --text-muted: #64748b;
+        --accent: #818cf8;
+        --accent-light: rgba(99,102,241,0.12);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #050810;
+      --surface: #0c1323;
+      --border: rgba(255,255,255,0.08);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #818cf8;
+      --accent-light: rgba(99,102,241,0.12);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-light: #eef2ff;
+    }
+
     body {
-      background: #050810;
-      color: #cbd5e1;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
       line-height: 1.7;
-      padding: 40px 24px 80px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
       max-width: 720px;
       margin: 0 auto;
+      padding: 60px 24px 80px;
     }
-    h1 { color: #fff; font-size: 2rem; font-weight: 900; margin-bottom: 6px; letter-spacing: -0.5px; }
-    .updated { color: #6b7a99; font-size: 0.875rem; margin-bottom: 32px; }
-    .card {
-      background: rgba(12,19,35,0.9);
-      border: 1px solid rgba(255,255,255,0.06);
+
+    .header {
+      margin-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 900;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 20px 22px;
-      margin-bottom: 14px;
+      padding: 22px 24px;
+      margin-bottom: 12px;
     }
-    h2 { color: #fff; font-size: 1rem; font-weight: 800; margin-bottom: 8px; }
-    p { color: #94a3b8; font-size: 0.9375rem; }
-    a { color: #a78bfa; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    .section h2 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .section p, .section ul {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+
+    .section ul li {
+      margin-bottom: 4px;
+    }
+
+    .section a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .section a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
   </style>
 </head>
 <body>
-  <h1>Terms of Service</h1>
-  <p class="updated">Last updated: June 2026</p>
+  <div class="container">
+    <div class="header">
+      <div class="badge">GutAI</div>
+      <h1>Terms of Service</h1>
+      <p class="subtitle">Last updated: July 2026</p>
+    </div>
 
-  <div class="card">
-    <h2>About GutAI</h2>
-    <p>GutAI provides AI-powered nutrition and gut health insights for informational and educational purposes.</p>
-  </div>
+    <div class="section">
+      <h2>1. About GutAI</h2>
+      <p>GutAI is a gut health and nutrition tracking application developed and operated by Jakub Vavrinec ("we", "us", or "our"). By downloading, installing or using GutAI, you agree to these Terms of Service. If you do not agree, do not use the app.</p>
+    </div>
 
-  <div class="card">
-    <h2>No Medical Advice</h2>
-    <p>GutAI does not provide medical advice, diagnosis or treatment. Always consult a qualified healthcare professional regarding medical conditions.</p>
-  </div>
+    <div class="section">
+      <h2>2. Eligibility</h2>
+      <p>You must be at least 16 years old to use GutAI. If you are under 18, you confirm that a parent or legal guardian has reviewed and consented to these Terms on your behalf. By using GutAI you represent that you meet these eligibility requirements.</p>
+    </div>
 
-  <div class="card">
-    <h2>User Responsibilities</h2>
-    <p>Users agree to use the service lawfully and not abuse, disrupt or attempt unauthorized access to the service.</p>
-  </div>
+    <div class="section">
+      <h2>3. No Medical Advice</h2>
+      <p>GutAI provides nutritional information and gut health insights for educational and informational purposes only. Nothing in the app constitutes medical advice, diagnosis or treatment. Always consult a qualified healthcare professional before making decisions about your health, diet or medical conditions. Do not disregard professional medical advice based on information from GutAI.</p>
+    </div>
 
-  <div class="card">
-    <h2>AI Generated Content</h2>
-    <p>GutAI uses artificial intelligence to generate responses. AI-generated information may occasionally contain inaccuracies and should not be solely relied upon for health decisions.</p>
-  </div>
+    <div class="section">
+      <h2>4. AI-Generated Content</h2>
+      <p>GutAI uses artificial intelligence to generate nutritional analyses, gut scores and dietary suggestions. AI-generated content may occasionally contain inaccuracies, errors or outdated information. We do not guarantee the accuracy, completeness or reliability of any AI-generated content. You use this content at your own risk.</p>
+    </div>
 
-  <div class="card">
-    <h2>Premium Subscription</h2>
-    <p>Premium subscriptions may include unlimited scans, unlimited GutAI Chat and additional premium features. Subscription management is handled through Google Play or the App Store.</p>
-  </div>
+    <div class="section">
+      <h2>5. User Responsibilities</h2>
+      <p>You agree to:</p>
+      <ul style="margin-top:10px">
+        <li>Use GutAI only for lawful purposes</li>
+        <li>Not attempt to reverse-engineer, decompile or access the source code of the app</li>
+        <li>Not use the app to distribute harmful, abusive or illegal content</li>
+        <li>Not attempt to circumvent usage limits or subscription restrictions</li>
+        <li>Keep your account credentials confidential</li>
+        <li>Notify us immediately of any unauthorized access to your account</li>
+      </ul>
+    </div>
 
-  <div class="card">
-    <h2>Limitation of Liability</h2>
-    <p>GutAI is provided "as is" without warranties. We are not responsible for medical decisions, indirect damages or losses resulting from the use of the service.</p>
-  </div>
+    <div class="section">
+      <h2>6. Premium Subscription</h2>
+      <p>GutAI offers an optional auto-renewing monthly subscription ("GutAI Premium") that unlocks additional features.</p>
+      <ul style="margin-top:10px">
+        <li><strong>Billing:</strong> Payment is charged to your App Store or Google Play account at confirmation of purchase. Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period.</li>
+        <li><strong>Cancellation:</strong> You may cancel at any time through your App Store or Google Play account settings. Cancellation takes effect at the end of the current billing period — you retain access until then.</li>
+        <li><strong>Refunds:</strong> Refund requests are handled by Apple (App Store) or Google (Play Store) under their respective refund policies. We do not process refunds directly.</li>
+        <li><strong>Price changes:</strong> We may change subscription prices at any time. You will be notified in advance and given the opportunity to cancel before the new price takes effect.</li>
+      </ul>
+    </div>
 
-  <div class="card">
-    <h2>Contact</h2>
-    <p><a href="mailto:gutai.app@gmail.com">gutai.app@gmail.com</a></p>
+    <div class="section">
+      <h2>7. Intellectual Property</h2>
+      <p>All content, branding, code, design and features of GutAI are owned by or licensed to Jakub Vavrinec and are protected by applicable intellectual property laws. You are granted a limited, non-exclusive, non-transferable licence to use GutAI for personal, non-commercial purposes. You may not copy, modify, distribute or create derivative works based on GutAI without our prior written consent.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Account Termination</h2>
+      <p>You may delete your account at any time through Profile → Account Settings. We reserve the right to suspend or terminate your account at our discretion if we believe you have violated these Terms, without prior notice and without liability. Upon termination, your right to use GutAI ceases immediately.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Disclaimer of Warranties</h2>
+      <p>GutAI is provided "as is" and "as available" without warranties of any kind, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose or non-infringement. We do not warrant that the app will be uninterrupted, error-free or free of viruses.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Limitation of Liability</h2>
+      <p>To the maximum extent permitted by applicable law, Jakub Vavrinec shall not be liable for any indirect, incidental, special, consequential or punitive damages, including but not limited to loss of data, loss of revenue or health-related decisions made based on GutAI content. Our total liability to you for any claim arising from these Terms shall not exceed the amount you paid us in the 12 months preceding the claim.</p>
+    </div>
+
+    <div class="section">
+      <h2>11. Dispute Resolution</h2>
+      <p>These Terms are governed by the laws of the Czech Republic. Any disputes arising from these Terms or your use of GutAI shall first be attempted to be resolved amicably by contacting us at the address below. If not resolved within 30 days, disputes shall be submitted to the competent courts of the Czech Republic.</p>
+    </div>
+
+    <div class="section">
+      <h2>12. Changes to These Terms</h2>
+      <p>We may update these Terms from time to time. We will notify you of material changes through the app or by email. Continued use of GutAI after changes take effect constitutes your acceptance of the revised Terms.</p>
+    </div>
+
+    <div class="section">
+      <h2>13. Contact</h2>
+      <p>For questions about these Terms, contact us at:<br><a href="mailto:gutai.app@gmail.com">gutai.app@gmail.com</a></p>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 GutAI by Jakub Vavrinec. All rights reserved.</p>
+    </div>
   </div>
 </body>
 </html>
